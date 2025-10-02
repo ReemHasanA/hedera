@@ -1,0 +1,17 @@
+{
+  "name": "hedera",
+  "version": "1.0.0",
+  "description": "try hedera smart contract",
+  "license": "ISC",
+  "author": "reem",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@hashgraph/sdk": "^2.73.2",
+    "dotenv": "^17.2.2",
+    "solc": "^0.8.30"
+  }
+}
